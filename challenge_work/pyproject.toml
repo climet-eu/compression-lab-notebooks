@@ -13,9 +13,10 @@ dependencies = ["numpy", "numba", "numcodecs", "scipy", "numcodecs-combinators",
 py-modules = []
 
 # Git pins for features from open upstream PRs (drop once merged and released):
-# - numcodecs-mask: mask-aware codec protocol (juntyr/numcodecs-mask#4)
+# - numcodecs-mask: mask-aware codec protocol (juntyr/numcodecs-mask#4), pinned to the commit
+#   WITHOUT the structural subclass hook - the hook changes mask.meta-over-stack streams
 # - numcodecs-pw-ratio: pack_signs (juntyr/numcodecs-pw-ratio#1), used by the
 #   pressure d and vo configurations (boolean sign plane + context_mixing.bitmap)
 [tool.uv.sources]
-numcodecs-mask = { git = "https://github.com/SF-N/numcodecs-mask", branch = "mask-aware-codecs" }
+numcodecs-mask = { git = "https://github.com/SF-N/numcodecs-mask", rev = "081b197ddff6259f059c450002e74019c3239fc8" }
 numcodecs-pw-ratio = { git = "https://github.com/SF-N/numcodecs-pw-ratio", branch = "abs-or-rel-and-sign-plane" }
