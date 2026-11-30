@@ -72,6 +72,12 @@ project:
             - file: 05-appendices/01-data-sources/03-cdsapi.ipynb
             - file: 05-appendices/01-data-sources/04-ecmwfapi.ipynb
   bibliography: .myst/doi.bib
+  error_rules:
+    - rule: link-resolves
+      severity: warn
+      keys:
+        - 'https://apps.ecmwf.int/mars-catalogue/'
+        - 'https://api.ecmwf.int/v1/key/'
 
 site:
   template: book-theme
