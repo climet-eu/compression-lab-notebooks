@@ -27,6 +27,8 @@ jobs:
 
       - name: Install uv
         uses: astral-sh/setup-uv@v7
+        with:
+          python-version: 3.12
 
       - name: Install Jupyter Book
         run: uv sync --group book
