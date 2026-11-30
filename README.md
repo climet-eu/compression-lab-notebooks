@@ -101,6 +101,7 @@ The following is an overview of all notebooks:
   - [`07-pressio.ipynb`](03-compressors/07-pressio.ipynb): LibPressio
   - [`08-safeguards.ipynb`](03-compressors/08-safeguards.ipynb): Compression Safeguards
   - [`09-random-projection.ipynb`](03-compressors/09-random-projection.ipynb): Random Projection
+  - [`10-filters-and-meta-compressors.ipynb`](03-compressors/10-filters-and-meta-compressors.ipynb): Filters and Meta-Compressors
 - [`04-challenges/`](04-challenges/README.md): Compression challenges
   - [`01-nan-missing-values.ipynb`](04-challenges/01-nan-missing-values.ipynb): NaN missing values
   - [`02-relative-error-bound.ipynb`](04-challenges/02-relative-error-bound.ipynb): Pointwise relative error bound

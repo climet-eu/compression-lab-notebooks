@@ -14,6 +14,7 @@ The **Online Laboratory for Data Compression in Climate Science and Meteorology*
 - [`07-pressio.ipynb`](07-pressio.ipynb): LibPressio
 - [`08-safeguards.ipynb`](08-safeguards.ipynb): Compression Safeguards
 - [`09-random-projection.ipynb`](09-random-projection.ipynb): Random Projection
+- [`10-filters-and-meta-compressors.ipynb`](10-filters-and-meta-compressors.ipynb): Filters and Meta-Compressors
 
 
 ## License
