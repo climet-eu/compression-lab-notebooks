@@ -53,6 +53,7 @@ project:
         - file: 03-compressors/07-pressio.ipynb
         - file: 03-compressors/08-safeguards.ipynb
         - file: 03-compressors/09-random-projection.ipynb
+        - file: 03-compressors/10-filters-and-meta-compressors.ipynb
     - title: Compression Challenges
       file: 04-challenges/README.md
       children:
@@ -71,6 +72,13 @@ project:
             - file: 05-appendices/01-data-sources/03-cdsapi.ipynb
             - file: 05-appendices/01-data-sources/04-ecmwfapi.ipynb
   bibliography: .myst/doi.bib
+  error_rules:
+    - rule: link-resolves
+      severity: warn
+      keys:
+        - 'https://apps.ecmwf.int/mars-catalogue/'
+        - 'https://api.ecmwf.int/v1/key/'
+        - 'https://github.com/climet-eu/egu26-compression-sc2-5/blob/1.0.0/pitches/*.pdf'
 
 site:
   template: book-theme
