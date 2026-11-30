@@ -78,6 +78,7 @@ project:
       keys:
         - 'https://apps.ecmwf.int/mars-catalogue/'
         - 'https://api.ecmwf.int/v1/key/'
+        - 'https://github.com/climet-eu/egu26-compression-sc2-5/blob/1.0.0/pitches/*.pdf'
 
 site:
   template: book-theme
